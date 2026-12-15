@@ -17,7 +17,7 @@ public class XYZEnv {
 		driver=new ChromeDriver();
 		driver.get("https://www.globalsqa.com/angularJs-protractor/BankingProject/#/login");
 		driver.manage().window().maximize();
-		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(20));
 	}
 	@AfterMethod
 	public void closeBrowser() {
