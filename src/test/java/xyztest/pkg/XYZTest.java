@@ -167,43 +167,43 @@ public class XYZTest extends XYZEnv {
 		Thread.sleep(5000);
 		
 	}
-	/*@Test(priority = 3)
+	@Test(priority = 3)
 	public void testing4() throws InterruptedException, IOException {
 		
 		//Home screen
 		XYZHomeScreen ob1=new XYZHomeScreen(driver);
 		Thread.sleep(5000);
-		File sr1=((TakesScreenshot)driver).getScreenshotAs(OutputType.FILE);
-		FileHandler.copy(sr1, new File("C:\\Users\\dilsh\\OneDrive\\Desktop\\Project\\XYZ Bznk\\Screenshots\\Deposit_Transactions_Withdrawal\\Home.png"));
+		File s1=((TakesScreenshot)driver).getScreenshotAs(OutputType.FILE);
+		FileHandler.copy(s1, new File("C:\\Users\\dilsh\\OneDrive\\Desktop\\Project\\XYZ Bznk\\Screenshots\\Home\\Home.png"));
 		ob1.buttonClick();
 				
 		//Your name screen
 		YourName ob2=new YourName(driver);
 		Thread.sleep(5000);
-		File sr2=((TakesScreenshot)driver).getScreenshotAs(OutputType.FILE);
-		FileHandler.copy(sr2, new File("C:\\Users\\dilsh\\OneDrive\\Desktop\\Project\\XYZ Bznk\\Screenshots\\Deposit_Transactions_Withdrawal\\Yourname.png"));
+		File s2=((TakesScreenshot)driver).getScreenshotAs(OutputType.FILE);
+		FileHandler.copy(s2, new File("C:\\Users\\dilsh\\OneDrive\\Desktop\\Project\\XYZ Bznk\\Screenshots\\Home\\Yourname.png"));
 		ob2.nameSelection("Harry Potter");
 		Thread.sleep(5000);
 				
-		File sr3=((TakesScreenshot)driver).getScreenshotAs(OutputType.FILE);
-		FileHandler.copy(sr3, new File("C:\\Users\\dilsh\\OneDrive\\Desktop\\Project\\XYZ Bznk\\Screenshots\\Deposit_Transactions_Withdrawal\\Harryporter.png"));
+		File s3=((TakesScreenshot)driver).getScreenshotAs(OutputType.FILE);
+		FileHandler.copy(s3, new File("C:\\Users\\dilsh\\OneDrive\\Desktop\\Project\\XYZ Bznk\\Screenshots\\Home\\Harryporter.png"));
 		Thread.sleep(5000);
 		ob2.loginbtn();
 				
 		//Account number
 		AccountNumber ob3=new AccountNumber(driver);
 		ob3.accountnumber("number:1004");
-		File sr4=((TakesScreenshot)driver).getScreenshotAs(OutputType.FILE);
-		FileHandler.copy(sr4, new File("C:\\Users\\dilsh\\OneDrive\\Desktop\\Project\\XYZ Bznk\\Screenshots\\Deposit_Transactions_Withdrawal\\Accountnumber.png"));
+		File s4=((TakesScreenshot)driver).getScreenshotAs(OutputType.FILE);
+		FileHandler.copy(s4, new File("C:\\Users\\dilsh\\OneDrive\\Desktop\\Project\\XYZ Bznk\\Screenshots\\Home\\Accountnumber.png"));
 		Thread.sleep(5000);
 		
-		//Logout
+		//Home button
 		Logout ob4=new Logout(driver);
 		ob4.homebtn();
-		File sr5=((TakesScreenshot)driver).getScreenshotAs(OutputType.FILE);
-		FileHandler.copy(sr5, new File("C:\\Users\\dilsh\\OneDrive\\Desktop\\Project\\XYZ Bznk\\Screenshots\\Deposit_Transactions_Withdrawal\\Accountnumber.png"));
+		File s5=((TakesScreenshot)driver).getScreenshotAs(OutputType.FILE);
+		FileHandler.copy(s5, new File("C:\\Users\\dilsh\\OneDrive\\Desktop\\Project\\XYZ Bznk\\Screenshots\\Home\\Accountnumber.png"));
 		Thread.sleep(5000);
 		
-	}*/
+	}
 	
 }
