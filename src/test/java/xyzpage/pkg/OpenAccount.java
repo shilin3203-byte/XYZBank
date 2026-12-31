@@ -42,6 +42,7 @@ WebDriver driver;
 	
 	Alert al=driver.switchTo().alert();
 	al.accept();
+	//use this
 	}
 
 }
