@@ -29,8 +29,6 @@ WebDriver driver;
 		user.selectByVisibleText(n);
 	}
 	public void loginbtn() throws IOException {
-		/*File src=((TakesScreenshot)driver).getScreenshotAs(OutputType.FILE);
-		FileHandler.copy(src, new File("C:\\Users\\dilsh\\OneDrive\\Desktop\\Project\\XYZ Bznk\\Screenshots\\Yourname.png"));*/
 		login.click();
 	}
 

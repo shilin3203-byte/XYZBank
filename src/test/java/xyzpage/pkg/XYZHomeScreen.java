@@ -28,5 +28,9 @@ public class XYZHomeScreen {
 		System.out.println("Title :"+title);
 		customer.click();
 	}
+	public void managerbtn() {
+		manager.click();
+	}
+	
 
 }

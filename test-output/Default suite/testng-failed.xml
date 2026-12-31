@@ -5,9 +5,15 @@
     <classes>
       <class name="xyztest.pkg.XYZTest">
         <methods>
+          <include name="testing3"/>
           <include name="testing1"/>
+          <include name="testing4"/>
           <include name="closeBrowser"/>
+          <include name="testing7"/>
           <include name="envSetup"/>
+          <include name="testing2"/>
+          <include name="testing5"/>
+          <include name="testing6"/>
         </methods>
       </class> <!-- xyztest.pkg.XYZTest -->
     </classes>
