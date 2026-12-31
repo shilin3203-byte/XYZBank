@@ -252,7 +252,7 @@ public class XYZTest extends XYZEnv {
 			
 		}
 		//Add Customer screen
-				@Test(priority = 4)
+				@Test(priority = 5)
 				public void testing6() throws InterruptedException, IOException {
 					
 					//Home screen
@@ -286,7 +286,7 @@ public class XYZTest extends XYZEnv {
 					
 				}
 			//Open Account screen
-			@Test(priority = 4)
+			@Test(priority = 6)
 			public void testing7() throws InterruptedException, IOException {
 					
 					//Home screen
