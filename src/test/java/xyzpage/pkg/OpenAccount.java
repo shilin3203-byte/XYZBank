@@ -35,7 +35,7 @@ WebDriver driver;
 	public void addCurrency() {
 		Select s=new Select(currency);
 		s.selectByVisibleText("Rupee");
-		
+		//Read this
 	}
 	public void processBtn() {
 	processbtn.click();
